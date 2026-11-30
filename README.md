@@ -1,1 +1,1 @@
-# edwardslides.github.io
+# Slides.github.io
